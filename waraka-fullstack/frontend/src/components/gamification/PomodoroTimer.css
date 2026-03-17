@@ -1,0 +1,126 @@
+.pomo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+}
+.pomo__header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pomo__title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+}
+.pomo__dots {
+  display: flex;
+  gap: 4px;
+}
+.pomo__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bg-hover);
+  transition: background 0.3s var(--ease);
+}
+.pomo__dot.filled {
+  background: var(--acc-primary);
+  box-shadow: 0 0 6px var(--acc-primary);
+}
+
+.pomo__modes {
+  display: flex;
+  gap: 2px;
+  width: 100%;
+  background: var(--bg-base);
+  padding: 3px;
+  border-radius: var(--radius-sm);
+}
+.pomo__mode {
+  flex: 1;
+  padding: 5px 4px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--txt-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all var(--dur) var(--ease);
+  white-space: nowrap;
+}
+.pomo__mode:hover { color: var(--txt-secondary); }
+.pomo__mode.active {
+  background: var(--bg-elevated);
+  color: var(--acc-primary);
+}
+
+.pomo__ring {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+.pomo__ring svg { width: 100%; height: 100%; }
+.pomo__time {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.pomo__subject-input {
+  width: 100%;
+}
+
+.pomo__controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pomo__btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--bdr);
+  color: var(--txt-secondary);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--dur) var(--ease);
+}
+.pomo__btn:hover {
+  background: var(--bg-hover);
+  color: var(--txt-primary);
+  transform: scale(1.05);
+}
+.pomo__btn--play {
+  width: 50px;
+  height: 50px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  box-shadow: 0 4px 16px rgba(108,99,255,0.35);
+}
+.pomo__btn--play:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 22px rgba(108,99,255,0.5);
+}
+
+.pomo__stat {
+  font-size: 11.5px;
+  color: var(--txt-muted);
+  font-family: var(--font-mono);
+}

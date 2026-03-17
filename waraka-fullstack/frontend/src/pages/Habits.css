@@ -1,0 +1,37 @@
+.habit-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--bdr);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all var(--dur) var(--ease);
+  animation: fadeUp 0.3s var(--ease) both;
+}
+.habit-card:hover { border-color: rgba(108,99,255,0.2); transform: translateX(2px); }
+.habit-card--done { border-color: rgba(0,212,170,0.18); }
+
+.habit-card__top { display: flex; align-items: flex-start; gap: 12px; }
+.habit-card__icon { font-size: 26px; flex-shrink: 0; }
+.habit-card__info { flex: 1; }
+.habit-card__name { font-size: 14px; font-weight: 700; display: block; margin-bottom: 5px; }
+
+.habit-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.habit-week__day {
+  height: 26px;
+  border-radius: 4px;
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--txt-muted);
+  transition: all var(--dur) var(--ease);
+}
+.habit-week__day.filled { background: rgba(108,99,255,0.2); color: var(--acc-primary); }

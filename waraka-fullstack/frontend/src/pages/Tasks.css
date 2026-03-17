@@ -1,0 +1,82 @@
+.tasks-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tasks-list { display: flex; flex-direction: column; gap: 7px; }
+
+.task-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--bdr);
+  border-radius: var(--radius-md);
+  transition: all var(--dur) var(--ease);
+  animation: fadeUp 0.25s var(--ease) both;
+}
+.task-card:hover {
+  border-color: rgba(108,99,255,0.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.task-card--done { opacity: 0.5; }
+.task-card--done:hover { opacity: 0.7; }
+
+.task-card__check {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  border: 2px solid var(--bdr);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #fff;
+  flex-shrink: 0;
+  cursor: pointer;
+  margin-top: 2px;
+  transition: all var(--dur) var(--ease);
+}
+.task-card__check:hover { border-color: var(--acc-secondary); }
+.task-card__check.on { background: var(--acc-secondary); border-color: var(--acc-secondary); }
+
+.task-card__body { flex: 1; min-width: 0; }
+.task-card__title { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+.task-card--done .task-card__title { text-decoration: line-through; color: var(--txt-muted); }
+.task-card__desc { font-size: 12px; color: var(--txt-secondary); margin-bottom: 6px; line-height: 1.5; }
+.task-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.task-card__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.task-card__xp {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--acc-primary);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+.task-card__delete {
+  background: transparent;
+  border: none;
+  color: var(--txt-muted);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: all var(--dur) var(--ease);
+}
+.task-card:hover .task-card__delete { opacity: 1; }
+.task-card__delete:hover { color: var(--acc-danger); background: rgba(239,68,68,0.1); }
